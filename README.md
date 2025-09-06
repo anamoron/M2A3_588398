@@ -4,9 +4,9 @@
 
 
 
-Reemplacé <div> por etiquetas semánticas como <header>, <nav>, <main>, <article>, <aside> y <footer>.
+Reemplacé <div> por etiquetas semánticas como <header>, <nav>, <main>, <article>, <aside> y <footer>
 
-También usé <time> para la fecha, <blockquote> para la cita y <address> para el contacto.
+También usé <time> para la fecha, <blockquote> para la cita y <address> para el contacto
 
 
 
